@@ -34,6 +34,7 @@ const Section = () => {
               more likely to eat the first thing you see on the counter or in
               the cupboard
             </p>
+            <p></p>
             
 
             <img src={apple} alt="" />
