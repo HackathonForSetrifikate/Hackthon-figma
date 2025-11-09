@@ -32,7 +32,7 @@ const Section = () => {
             <p className="mb-5">
               Keep healthy food readily available. When you get hungry, you’re
               more likely to eat the first thing you see on the counter or in
-              the cupboard.
+              the cupboard
             </p>
             
 
