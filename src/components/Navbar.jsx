@@ -17,8 +17,9 @@ const Navbar = () => {
       <nav className="fixed top-0 left-0 right-0 bg-white z-50 py-13 px-4">
         <div className="container max-w-[80%] mx-auto">
           <div className="flex justify-between items-center">
-            <div>
+            <div className='flex gap-3'>
               <img src={Logo} alt="Logo" className="" />
+              <p className='font-bold'>f.palace</p>
             </div>
 
             <div className="relative w-1/4 h-12">
@@ -75,7 +76,7 @@ const Navbar = () => {
         </div>
       </div>
 
-      <section flex className='relative min-h-screen bg-gradient-to-b from-[#FFF6ED] to-white flex w-full items-center'>
+      <section  className='relative min-h-screen bg-gradient-to-b from-[#FFF6ED] to-white flex w-full items-center'>
         <div className="absolute top-1/2 right-0 w-[600px] h-[600px] rounded-full bg-gradient-radial from-[#FFE4CC] to-transparent opacity-60 blur-3xl" />
         <div className='w-full h-full'>
           <picture>
