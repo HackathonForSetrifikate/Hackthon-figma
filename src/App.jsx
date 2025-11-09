@@ -5,12 +5,10 @@ import Main from './components/Main'
 
 const App = () => {
   return (
-    <div>
+    <div className='background-white'>
       
       
       <Navbar />
-      <Main />
-      <Footer />
       
       
       </div>
