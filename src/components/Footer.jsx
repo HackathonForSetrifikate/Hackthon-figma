@@ -2,7 +2,7 @@ import React from 'react'
 
 const Footer = () => {
   return (
-    <div ><p className='text-erorr'>hello world</p></div>
+    <div ><p className=''></p></div>
   )
 }
 

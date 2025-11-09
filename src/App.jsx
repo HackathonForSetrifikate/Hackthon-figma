@@ -6,9 +6,11 @@ import MySection from './components/MySection'
 
 const App = () => {
   return (
-    <div>
-      <MySection />
-    </div>
+ <div>
+  <Navbar/>
+  <MySection/>
+  <Footer/>
+ </div>
   )
 }
 
